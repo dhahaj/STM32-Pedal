@@ -1,0 +1,50 @@
+﻿Line,Qty,Designators,Value / Comment,Description,Manufacturer,Manufacturer Part Number,Footprint,Supplier,Supplier Part Number,Datasheet
+1,1,C101,100uF 35V,"Aluminium electrolytic capacitor, SMD 8x10.2 mm (Panasonic size F)",Panasonic,EEE-FK1V101P,CAP ALSMD POLY 8.00MM H10.80MM,,,
+2,29,"C102, C104, C106, C107, C109, C201, C202, C203, C204, C206, C208, C213, C308, C309, C311, C313, C317, C318, C320, C322, C324, C401, C402, C403, C404, C405, C406, C407, C408",100nF,"Ceramic capacitor, 0603",Murata,GRM188R71H104KA93D,CAP 0603_1608,,,
+3,5,"C103, C303, C305, C306, C307",10uF/25V,"Ceramic capacitor, 1206",Murata,GRM31CR71E106KA12L,CAP 1206_3216,,,
+4,2,"C105, C110",4.7uF/50V,"Ceramic capacitor, 1206",Murata,GRM31CR71H475KA12L,CAP 1206_3216,,,
+5,1,C108,22uF/10V,"Ceramic capacitor, 1206",Murata,GRM31CR71A226KE15L,CAP 1206_3216,,,
+6,2,"C111, C112",10nF,"Ceramic capacitor, 0603",Murata,GRM188R71H103KA01D,CAP 0603_1608,,,
+7,8,"C113, C205, C310, C312, C314, C319, C321, C325",10uF/10V,"Ceramic capacitor, 0805",Murata,GRM21BR71A106KA73L,CAP 0805_2012,,,
+8,3,"C207, C214, C323",1uF,"Ceramic capacitor, 0603",Murata,GRM188R71E105KA12D,CAP 0603_1608,,,
+9,4,"C209, C210, C315, C316",2.2uF,"Ceramic capacitor, 0805",Murata,GRM21BR71E225KA73L,CAP 0805_2012,,,
+10,2,"C211, C212",10pF,"Ceramic capacitor, 0603",Murata,GRM1885C1H100JA01D,CAP 0603_1608,,,
+11,1,C301,100nF C0G,"Ceramic capacitor, 1206",TDK,C3216C0G1H104J160AA,CAP 1206_3216,,,
+12,1,C302,100pF,"Ceramic capacitor, 0603",Murata,GRM1885C1H101JA01D,CAP 0603_1608,,,
+13,1,C304,2.2nF,"Ceramic capacitor, 0603",Murata,GRM1885C1H222JA01D,CAP 0603_1608,,,
+14,2,"D101, D103",SS14,"Schottky diode, SMA (DO-214AC)",Vishay,SS14-E3/61T,ST DO214AC SMA,,,https://www.vishay.com/docs/88746/ss12.pdf
+15,1,D102,SMAJ20A,"TVS diode, unidirectional, SMA (DO-214AC)",Bourns,SMAJ20A,Bourns DO214AC SMA,,,https://www.bourns.com/docs/Product-Datasheets/SMAJ.pdf
+16,2,"D201, D202",CDSOD323-T05LC,"ESD protection diode, bidirectional, SOD-323",Bourns,CDSOD323-T05LC,SOD323 IPC,,,https://www.bourns.com/docs/Product-Datasheets/CDSOD323-TxxLC.pdf
+17,1,D301,1N4148W,"Switching diode, SOD-123",Diodes Incorporated,1N4148W-7-F,SOD-123,,,https://www.diodes.com/assets/Datasheets/BAV16W_1N4148W.pdf
+18,2,"D401, D402",WP7113ID,"LED, 5 mm round, through-hole",Kingbright,WP7113ID,LED_D5.0mm_P2.54mm_Kingbright-WP7113,,,https://www.kingbrightusa.com/images/catalog/SPEC/WP7113ID.pdf
+19,1,F101,0.5A 30V,"PTC resettable fuse, 1812",Bourns,MF-MSMF050/30X-2,Fuse_1812_4.6x3.2mm_Bourns-MF-MSMF-Style2,,,https://www.bourns.com/docs/Product-Datasheets/mf-msmf.pdf
+20,1,FB101,742792651,"Ferrite bead, 0603",Würth Elektronik,742792651,FER 0603_1608,,,https://www.we-online.com/components/products/datasheet/742792651.pdf
+21,1,J101,694106301002,"DC power jack, 2.0 mm centre pin (takes 2.1 mm ID plugs), right angle THT (1 centre pin, 2 sleeve, 3 sleeve switch: closed to 2 with no plug, opens on insertion)",Würth Elektronik,694106301002,DC_Jack_2.0mm_Wurth_694106301002,,,https://www.we-online.com/components/products/datasheet/694106301002.pdf
+22,1,J201,USB4105-GF-A,"USB Type-C receptacle, USB 2.0, SMT top mount; paired contacts share one land (A1B12, A4B9, B4A9, B1A12); S1-S4 shell",GCT,USB4105-GF-A,USB-C_Receptacle_GCT_USB4105-GF-A,Future Electronics,USB4105-GF-A,https://gct.co/files/drawings/usb4105.pdf
+23,1,J202,FTS-105-01-F-D,"Pin header 2x05, 1.27 mm pitch, THT straight (SWD debug)",Samtec,FTS-105-01-F-D,PinHeader_2x05_P1.27mm_Vertical_Samtec-FTS-105-01-D,Avnet,FTS-105-01-F-D,https://suddendocs.samtec.com/catalog_english/fts.pdf
+24,2,"J301, J302",NMJ4HFD2,"1/4in mono switched jack, horizontal PCB (T tip, TN tip normal, S sleeve, SN sleeve normal; normals closed with no plug)",Neutrik,NMJ4HFD2,Jack_6.35mm_Neutrik_NMJ4HFD2,Powell Electronics,NMJ4HFD2,https://www.neutrik.com/media/8576/download/st-nmj4hfd2.pdf
+25,2,"J401, J402",B2B-PH-K-S,"JST PH 2-pin header, 2.0 mm pitch, THT top entry",JST,B2B-PH-K-S(LF)(SN),JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,,,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
+26,1,K301,G6K-2F-Y DC3,"Signal relay DPDT, 3 VDC coil 91 ohm, SMD (part A coil, B pole 1, C pole 2)",Omron,G6K-2F-Y DC3,Relay_SMD_Omron_G6K-2F-Y,,,https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6k.pdf
+27,1,L101,10uH,"Shielded power inductor, Wurth WE-LQS 5040",Würth Elektronik,74404054100,L_5040_5.0x5.0mm_WE-LQS,,,https://www.we-online.com/components/products/datasheet/74404054100.pdf
+28,1,Q301,BSS138,"N-channel logic-level MOSFET, 50 V, 220 mA, SOT-23",onsemi,BSS138,TI SOT-23-3 DBZ,Future Electronics,BSS138,https://www.onsemi.com/pdf/datasheet/bss138-d.pdf
+29,1,R101,17.8k,"Resistor, 0603",Vishay,CRCW060317K8FKEA,RES 0603_1608,,,
+30,8,"R102, R201, R307, R308, R407, R408, R411, R412",10k,"Resistor, 0603",Vishay,CRCW060310K0FKEA,RES 0603_1608,,,
+31,2,"R202, R203",5.1k,"Resistor, 0603",Vishay,CRCW06035K10FKEA,RES 0603_1608,,,
+32,5,"R204, R205, R206, R207, R305",33R,"Resistor, 0603",Vishay,CRCW060333R0FKEA,RES 0603_1608,,,
+33,2,"R301, R302",1M,"Resistor, 0603",Vishay,CRCW06031M00FKEA,RES 0603_1608,,,
+34,9,"R303, R401, R402, R403, R404, R405, R406, R409, R410",1k,"Resistor, 0603",Vishay,CRCW06031K00FKEA,RES 0603_1608,,,
+35,3,"R304, R309, R314",100R,"Resistor, 0603",Vishay,CRCW0603100RFKEA,RES 0603_1608,,,
+36,3,"R306, R413, R414",470R,"Resistor, 0603",Vishay,CRCW0603470RFKEA,RES 0603_1608,,,
+37,4,"R310, R311, R315, R316",100k,"Resistor, 0603",Vishay,CRCW0603100KFKEA,RES 0603_1608,,,
+38,2,"R312, R313",4.7k,"Resistor, 0603",Vishay,CRCW06034K70FKEA,RES 0603_1608,,,
+39,1,R317,68k,"Resistor, 0603",Vishay,CRCW060368K0FKEA,RES 0603_1608,,,
+40,6,"RV401, RV402, RV403, RV404, RV405, RV406",B10K,"Potentiometer 9 mm, vertical PCB mount, insulated knurled shaft (1 CCW end, 2 wiper, 3 CW end)",Taiwan Alpha,RV09AF-40-20K-B10K,Pot_9mm_Alpha_RV09AF-40_Vertical,,,https://static.chipdip.ru/lib/265/DOC029265854.pdf
+41,1,S401,100SP3T1B1M2REH,"Miniature toggle SPDT ON-OFF-ON, PCB mount (2 common; pos 1 closes 2-3, pos 3 closes 2-1)",E-Switch,100SP3T1B1M2REH,SW_Toggle_SPDT_E-Switch_100-M2_P4.70mm,Master Electronics,100SP3T1B1M2REH,https://configured-product-images.s3.amazonaws.com/Datasheets/100.pdf
+42,2,"SW201, SW202",TL3315NF160Q,"Tactile switch 4.5 x 4.5 mm SMD low profile, 160 gf, 4 pads (1-2 and 3-4 joined inside; pressed joins the pairs)",E-Switch,TL3315NF160Q,E-SWITCH TL3315,,,https://configured-product-images.s3.amazonaws.com/Datasheets/TL3315.pdf
+43,1,U101,TPS560430X3FDBVR,"Buck converter 4-36 V in, 600 mA, 1.1 MHz forced PWM, fixed 3.3 V, SOT-23-6",Texas Instruments,TPS560430X3FDBVR,SOT-23-6_1.6x2.9mm_P0.95mm_TI-DBV0006A,,,https://www.ti.com/lit/ds/symlink/tps560430.pdf
+44,1,U102,TPS7A4901DGN,"LDO regulator 3-36 V in, 150 mA, 15.4 uVrms, adjustable 1.194-33 V, HVSSOP-8 PowerPAD",Texas Instruments,TPS7A4901DGNR,HVSSOP-8-1EP_3x3mm_P0.65mm_TI-DGN0008D,,,https://www.ti.com/lit/ds/symlink/tps7a49.pdf
+45,1,U201,STM32H563RIT6,"MCU Arm Cortex-M33 250 MHz, 2 MB flash, 640 KB RAM, LQFP64 10x10",STMicroelectronics,STM32H563RIT6,TI TQFP-64 PAG0064A,TME,STM32H563RIT6,https://www.st.com/resource/en/datasheet/stm32h563ri.pdf
+46,1,U301,OPA1678IDR,"Dual audio op-amp, 4.5-36 V, 4.5 nV/rtHz, SOIC-8",Texas Instruments,OPA1678IDR,TI SOIC-8 D,Arrow Electronics,OPA1678IDR,https://www.ti.com/lit/ds/symlink/opa1678.pdf
+47,1,U302,PCM1863DBTR,"Audio ADC stereo 24-bit 192 kHz, 110 dB, universal front end with PGA, I2C/SPI control, TSSOP-30",Texas Instruments,PCM1863DBTR,TI TSSOP-30 DBT0030A,Mouser,595-PCM1863DBTR,https://www.ti.com/lit/ds/symlink/pcm1863.pdf
+48,1,U303,PCM5102APWR,"Audio DAC stereo 32-bit 384 kHz, 112 dB, 2.1 Vrms DirectPath ground-centred output, TSSOP-20",Texas Instruments,PCM5102APWR,MICROCHIP TSSOP-20 4.4MM BODY,Mouser,595-PCM5102APWR,https://www.ti.com/lit/ds/symlink/pcm5102a.pdf
+49,1,Y201,24.576MHz,"Quartz crystal, 3.2 x 2.5 mm 4-pad SMD (1, 3 crystal; 2, 4 case ground)",ECS Inc.,ECS-245.7-8-33-RWY-TR,Crystal_SMD_3225-4Pin_3.2x2.5mm_ECS-ECX-32,,,https://www.ecsxtal.com/store/pdf/ecx-32.pdf
