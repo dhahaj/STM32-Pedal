@@ -1,5 +1,5 @@
 Record=TopLevelDocument|FileName=1 Top.SchDoc|SheetNumber= 
-Record=NoMainPathDocument|SourceDocument=1 Top.SchDoc|FileName=2 Power.SchDoc|SheetNumber= 
-Record=NoMainPathDocument|SourceDocument=1 Top.SchDoc|FileName=3 MCU.SchDoc|SheetNumber= 
-Record=NoMainPathDocument|SourceDocument=1 Top.SchDoc|FileName=4 Audio.SchDoc|SheetNumber= 
-Record=NoMainPathDocument|SourceDocument=1 Top.SchDoc|FileName=5 Controls.SchDoc|SheetNumber= 
+Record=SheetSymbol|SourceDocument=1 Top.SchDoc|Designator=Audio|SchDesignator=Audio|FileName=4 Audio.SchDoc|SheetNumber= |SymbolType=Normal|RawFileName=4 Audio.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=1 Top.SchDoc|Designator=Controls|SchDesignator=Controls|FileName=5 Controls.SchDoc|SheetNumber= |SymbolType=Normal|RawFileName=5 Controls.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=1 Top.SchDoc|Designator=MCU|SchDesignator=MCU|FileName=3 MCU.SchDoc|SheetNumber= |SymbolType=Normal|RawFileName=3 MCU.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=1 Top.SchDoc|Designator=Power|SchDesignator=Power|FileName=2 Power.SchDoc|SheetNumber= |SymbolType=Normal|RawFileName=2 Power.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
